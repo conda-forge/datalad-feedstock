@@ -1,6 +1,6 @@
 {% set name = "datalad" %}
-{% set version = "1.8.0" %}
-{% set sha256 = "588a10c59b8a5a3af4bc13a2547db6778a1a5add618b60be038fba3757aa3e01" %}
+{% set version = "1.8.1" %}
+{% set sha256 = "40564ab956eaf1fa27fd33adefa7f36de1a54cddaeaf3eb5c5febac705c44ec5" %}
 
 package:
   name: {{ name|lower }}
